@@ -9,7 +9,9 @@ tmp <- tempdir() # create temporary directory
 setwd(tmp)       # go there
 ```
 
-> If you want to use your files pane, you can click on the gear icon that says "More" and select "Go To Working Directory".
+> If you want to use your files pane to navigate, you can click on the gear icon that says "More" and select "Go To Working Directory".
+
+Using a temporary directory created by R is convenient because R will clean up this directory once we close this session.
 
 ## Step 2: Clone the contributor's repository
 
