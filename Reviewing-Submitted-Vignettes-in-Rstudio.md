@@ -17,7 +17,7 @@ Remember that you will want to clone the repository of the contributor. You can 
 
 ```r
 library('git2r')
-repo <- clone("https://github.com/panastheod/popgenInfo.git", "popgenInfo") # clone the repository
+repo <- clone("https://github.com/USER/popgenInfo.git", "popgenInfo") # clone the repository
 ## cloning into 'popgenInfo'...
 ## Receiving objects:   1% (36/3542),    9 kb
 ## Receiving objects:  11% (390/3542),   81 kb
