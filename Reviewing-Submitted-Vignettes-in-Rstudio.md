@@ -50,8 +50,19 @@ checkout(repo, "BRANCHNAME")
 
 ## Step 4: Render the document
 
+#### Rendering by hand
+
 Now that you're in the "use" directory, you can open the document with `file.edit("submitted_vignette.Rmd")` and then render it using the "knit" button at the top of the file pane. If everything goes smoothly, you should have a rendered HTML document for you to review. 
 
+#### Rendering by code
+
+If you can't be bothered to point and click, here's a solution:
+
+```r
+# Render and show the file
+rmarkdown::render("submitted_vignette.Rmd")
+file.show("submitted_vignette.html")
+```
 
 ## Troubleshooting
 
