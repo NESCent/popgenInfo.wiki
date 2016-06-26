@@ -39,9 +39,8 @@ setwd("popgenInfo/use") # move into the "use" folder.
 
 Since we work in a GitHub flow model, the new content will always be in a separate branch. At the top of the pull request in GitHub, you'll see under the title (substituting USER for the user name and BRANCHNAME for the name of the branch):
 
-```
-USER  wants to merge n commits into NESCent:master from USER:BRANCHNAME
-```
+**USER**  wants to merge n commits into `NESCent:master` from `USER:BRANCHNAME`
+
 
 To switch to this branch, simply use *git2r*'s function `checkout()`
 
