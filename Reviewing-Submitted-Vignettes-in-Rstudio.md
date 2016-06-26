@@ -35,7 +35,21 @@ repo <- clone("https://github.com/USER/popgenInfo.git", "popgenInfo") # clone th
 setwd("popgenInfo/use") # move into the "use" folder.
 ```
 
-## Step 3: Render the document
+## Step 3: Checkout the branch
+
+Since we work in a GitHub flow model, the new content will always be in a separate branch. At the top of the pull request in GitHub, you'll see under the title (substituting USER for the user name and BRANCHNAME for the name of the branch):
+
+```
+USER  wants to merge n commits into NESCent:master from USER:BRANCHNAME
+```
+
+To switch to this branch, simply use *git2r*'s function `checkout()`
+
+```r
+checkout(repo, "BRANCHNAME")
+```
+
+## Step 4: Render the document
 
 Now that you're in the "use" directory, you can open the document with `file.edit("submitted_vignette.Rmd")` and then render it using the "knit" button at the top of the file pane. If everything goes smoothly, you should have a rendered HTML document for you to review. 
 
